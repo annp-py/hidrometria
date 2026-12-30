@@ -65,12 +65,13 @@
           "widgetId": "widget_hero",
           "bbox": {
             "width": "100%",
-            "height": "660px"
+            "height": "calc(100vh - 60px)"
           },
           "setting": {
             "autoProps": {
               "height": "CUSTOM"
-            }
+            },
+            "heightMode": "fixed"
           }
         }
       },
@@ -209,7 +210,7 @@
           "type": "WIDGET",
           "widgetId": "widget_header",
           "bbox": {
-            "left": "176px",
+            "left": "166px",
             "top": "0px",
             "right": "0px",
             "height": "60px"
@@ -227,10 +228,10 @@
           "type": "WIDGET",
           "widgetId": "widget_2",
           "bbox": {
-            "left": "0px",
-            "top": "0px",
-            "width": "176px",
-            "height": "60px"
+            "left": "14px",
+            "top": "8px",
+            "width": "140px",
+            "height": "44px"
           },
           "setting": {
             "autoProps": {
@@ -277,7 +278,7 @@
           "type": "WIDGET",
           "widgetId": "widget_header",
           "bbox": {
-            "left": "160px",
+            "left": "158px",
             "top": "0px",
             "right": "0px",
             "height": "56px"
@@ -295,10 +296,10 @@
           "type": "WIDGET",
           "widgetId": "widget_2",
           "bbox": {
-            "left": "0px",
-            "top": "0px",
-            "width": "160px",
-            "height": "56px"
+            "left": "14px",
+            "top": "7px",
+            "width": "132px",
+            "height": "42px"
           },
           "setting": {
             "autoProps": {
@@ -324,7 +325,7 @@
           "type": "WIDGET",
           "widgetId": "widget_header",
           "bbox": {
-            "left": "140px",
+            "left": "144px",
             "top": "0px",
             "right": "0px",
             "height": "50px"
@@ -342,10 +343,10 @@
           "type": "WIDGET",
           "widgetId": "widget_2",
           "bbox": {
-            "left": "0px",
-            "top": "0px",
-            "width": "140px",
-            "height": "50px"
+            "left": "12px",
+            "top": "6px",
+            "width": "120px",
+            "height": "38px"
           },
           "setting": {
             "autoProps": {
@@ -373,12 +374,12 @@
           "bbox": {
             "left": null,
             "width": 8,
-            "height": "648px"
+            "height": "100%"
           },
           "setting": {
             "autoProps": {
               "width": "CUSTOM",
-              "height": "CUSTOM"
+              "height": "STRETCH"
             }
           }
         },
@@ -388,12 +389,12 @@
           "bbox": {
             "left": null,
             "width": 4,
-            "height": "648px"
+            "height": "100%"
           },
           "setting": {
             "autoProps": {
               "width": "CUSTOM",
-              "height": "CUSTOM"
+              "height": "STRETCH"
             }
           }
         }
@@ -1434,10 +1435,10 @@
       "label": "Encabezado ANNP",
       "id": "widget_header",
       "config": {
-        "text": "<p style=\"margin:0;padding:0;color:#ffffff;font-size:clamp(11px, 2.8vw, 15px);line-height:1.2;font-weight:700;white-space:normal;\">| Sistema de Información Hidrométrica</p>",
+        "text": "<p style=\"margin:0;padding:0;color:#ffffff;font-size:clamp(11px, 2.8vw, 15px);line-height:1.2;font-weight:700;white-space:nowrap;display:flex;align-items:center;\"><span style=\"display:inline-block;margin-right:12px;color:#5a7d95;font-weight:400;line-height:1;\">|</span><span>Sistema de Información Hidrométrica</span></p>",
         "placeholder": "",
         "style": {
-          "wrap": true,
+          "wrap": false,
           "color": "#ffffff",
           "fontSize": "clamp(11px, 2.8vw, 15px)",
           "fontWeight": "bold",
@@ -1684,11 +1685,6 @@
         "background": {
           "color": "#061520",
           "fillType": "fill"
-        },
-        "borderBottom": {
-          "type": "solid",
-          "color": "#1e3e52",
-          "width": "1px"
         }
       },
       "id": "widget_2"
