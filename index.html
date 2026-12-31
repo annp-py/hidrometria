@@ -124,4 +124,21 @@
 
 		"esri/": "https://API_URL/esri/"
 	}
-}</script><script src="./jimu-core/init.js"></script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "20fa79c141f14558821f8a91123efe7d"}'></script><!-- End Cloudflare Web Analytics --></body></html>
+}</script><script src="./jimu-core/init.js"></script><!-- Cloudflare Web Analytics -->
+<script>
+  (function () {
+    var h = window.location.hostname.toLowerCase();
+    var token = h === 'annp-py.github.io'
+      ? '20fa79c141f14558821f8a91123efe7d'
+      : (h === 'annp.gov.py' || h.endsWith('.annp.gov.py'))
+        ? '927b20923159437d9823a994efe11ad9'
+        : null;
+    if (!token) return;
+    var s = document.createElement('script');
+    s.type = 'module';
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.setAttribute('data-cf-beacon', JSON.stringify({ token: token }));
+    document.body.appendChild(s);
+  })();
+</script>
+<!-- End Cloudflare Web Analytics --></body></html>
